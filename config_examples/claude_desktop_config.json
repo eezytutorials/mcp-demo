@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "csetamila-math": {
+      "command": "python3",
+      "args": [
+        "/absolute/path/to/mcp_masterclass_codebase/01_basic_math_server/server.py"
+      ]
+    },
+    "csetamila-ecommerce-sqlite": {
+      "command": "python3",
+      "args": [
+        "/absolute/path/to/mcp_masterclass_codebase/02_sqlite_resource_server/server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

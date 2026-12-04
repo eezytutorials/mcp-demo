@@ -1,0 +1,3 @@
+# Minimal requirements: Python 3.8+ Standard Library only for raw stdio.
+# Optional for high-level FastMCP decorator syntax:
+# fastmcp>=0.1.0

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "csetamila-sqlite": {
+      "type": "command",
+      "command": "python3 /absolute/path/to/mcp_masterclass_codebase/02_sqlite_resource_server/server.py"
+    }
+  }
+}
